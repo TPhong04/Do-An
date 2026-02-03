@@ -1,0 +1,44 @@
+name: dong_ho_deo_tay
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0 # Tôi đã chỉnh lại SDK về mức phổ biến để tránh lỗi kén phiên bản
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.1.2
+  fl_chart: ^0.66.0
+
+  # Thư viện định dạng tiền tệ
+  intl: ^0.17.0 
+  
+  # Các thư viện khác của bạn
+  http: ^1.6.0
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.3
+  url_launcher: ^6.3.2
+  webfeed: ^0.7.0
+  cached_network_image: ^3.4.1
+  geolocator: ^14.0.1
+  image_picker: ^1.2.1
+  http_parser: ^4.0.2
+  socket_io_client: ^2.0.3
+  file_picker: ^10.2.4
+  spreadsheet_decoder: ^2.0.2
+  path_provider: ^2.1.4
+  open_filex: ^4.4.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
